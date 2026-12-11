@@ -25,7 +25,7 @@ Solutions are organized by **platform and problem category**, making them easy t
 
 **CSES Problem Set**
 
-[Browse Introductory Problems](solutions/cses/Introductory-Problems/)
+[Browse Introductory Problems](solutions/cses/introductory-problems/)
 
 More platforms and categories will be added as the archive grows.
 
