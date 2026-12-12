@@ -25,7 +25,7 @@ Solutions are organized by **platform and problem category**, making them easy t
 
 **CSES Problem Set**
 
-[Browse Introductory Problems](solutions/cses/introductory-problems/)
+[Browse introductory problems](solutions/cses/introductory-problems/)
 
 More platforms and categories will be added as the archive grows.
 
@@ -37,7 +37,7 @@ More platforms and categories will be added as the archive grows.
 
 **Example**
 
-`solutions/cses/Introductory-Problems/1094-increasing-array.cpp`
+`solutions/cses/introductory-problems/1094-increasing-array.cpp`
 
 Each solution aims to include:
 
@@ -54,7 +54,7 @@ Solutions are written in C++ and can be compiled using GCC.
 
 For example, to run the CSES Increasing Array solution on Windows with MinGW g++:
 
-`g++ -std=c++23 -O2 -Wall -Wextra solutions/cses/Introductory-Problems/1094-increasing-array.cpp -o solution.exe`
+`g++ -std=c++23 -O2 -Wall -Wextra solutions/cses/introductory-problems/1094-increasing-array.cpp -o solution.exe`
 
 Then execute:
 
