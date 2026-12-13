@@ -1,4 +1,4 @@
-/*
+/**
  * Problem: Number Spiral
  * Judge: CSES
  * Problem ID: 1071
@@ -35,6 +35,5 @@ int main() {
         cout << z * z - (z % 2 ? abs(x - 1) + abs(y - z)
                                : abs(x - z) + abs(y - 1)) << '\n';
     }
-
 }
 

@@ -1,4 +1,4 @@
-/*
+/**
  * Problem: Weird Algorithm
  * Judge: CSES
  * Problem ID: 1068
@@ -34,6 +34,5 @@ int main() {
     }
 
     cout << n;
-
 }
 

@@ -1,4 +1,4 @@
-/*
+/**
  * Problem: Increasing Array
  * Judge: CSES
  * Problem ID: 1094
@@ -41,8 +41,6 @@ int main() {
     }
 
     cout << operations << '\n';
-
-    return 0;
 }
 
 

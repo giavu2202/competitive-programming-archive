@@ -1,4 +1,4 @@
-/*
+/**
  * Problem: Permutations
  * Judge: CSES
  * Problem ID: 1070
@@ -32,6 +32,5 @@ int main() {
 
     for (int i = 2; i <= n; i += 2) cout << i << " ";
     for (int i = 1; i <= n; i += 2) cout << i << " ";
-
 }
 

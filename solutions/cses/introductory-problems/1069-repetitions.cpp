@@ -1,10 +1,10 @@
-/*
+/**
  * Problem: Repetitions
  * Judge: CSES
  * Problem ID: 1069
  * Link: https://cses.fi/problemset/task/1069
  *
- * Algorithm: Implementation
+ * Algorithm: Linear Scan
  * Time Complexity: O(n)
  * Auxiliary Space: O(n)
  */
@@ -45,7 +45,6 @@ int main() {
     }
 
     cout << ans;
-
 }
 
 

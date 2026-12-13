@@ -1,4 +1,4 @@
-/*
+/**
  * Problem: Missing Number
  * Judge: CSES
  * Problem ID: 1083
@@ -34,6 +34,5 @@ int main() {
     }
 
     cout << n * (n + 1) / 2  - sum;
-
 }
 
