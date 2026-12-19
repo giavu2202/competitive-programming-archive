@@ -37,7 +37,7 @@ int main() {
         int l = -1, r = -1;
 
         s = ' ' + s;
-        mp[{0, 0}] = 0;a
+        mp[{0, 0}] = 0;
 
         for (int i = 1; i <= n; ++i) {
             if (s[i] == 'L') cur_x--;
