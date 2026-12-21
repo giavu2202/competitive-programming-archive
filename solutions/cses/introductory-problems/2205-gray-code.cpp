@@ -4,7 +4,7 @@
  * Problem ID: 2205
  * Link: https://cses.fi/problemset/task/2205
  *
- * Algorithm: Brute Force
+ * Algorithm: Brute Force, Adhoc
  * Time Complexity: O(n*2^n)
  * Auxiliary Space: O(2^n)
  */

@@ -4,7 +4,7 @@
  * Problem ID: 1072
  * Link: https://cses.fi/problemset/task/1072
  *
- * Algorithm: Math
+ * Algorithm: Math, Dynamic Programming
  * Time Complexity: O(n)
  * Auxiliary Space: O(1)
  */
@@ -16,8 +16,6 @@ using namespace std;
 #define int128 __int128
 
 const int N = 1e4 + 5;
-const int R[] = {1, 1, -1, -1, 2, 2, -2, -2};
-const int C[] = {2, -2, 2, -2, 1, -1, 1, -1};
 
 int n;
 
