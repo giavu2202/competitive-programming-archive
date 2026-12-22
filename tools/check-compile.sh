@@ -10,7 +10,7 @@ Usage:
 
 Environment variables:
   CXX     C++ compiler (default: g++)
-  CXXSTD  GNU C++ standard (default: gnu++17)
+  CXXSTD  GNU C++ standard (default: gnu++23)
 USAGE
 }
 
@@ -18,7 +18,7 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$repo_root"
 
 compiler="${CXX:-g++}"
-standard="${CXXSTD:-gnu++17}"
+standard="${CXXSTD:-gnu++23}"
 
 if ! command -v "$compiler" >/dev/null 2>&1; then
   printf 'Compiler not found: %s\n' "$compiler" >&2

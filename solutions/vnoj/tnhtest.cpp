@@ -42,7 +42,7 @@ int main() {
 
     long long base = 0;
 
-    for (int i = 0; i <= a.size() - 1; ++i) {
+    for (int i = 0; i < a.size(); ++i) {
         base *= 10;
         base %= c;
         base += a[i] - '0';

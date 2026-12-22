@@ -47,11 +47,11 @@ void dfs(int col) {
             underAttacked[attackRow][attackCol]++;
 
         /// Diagonal up right
-        for (attackRow = row - 1, attackCol = col + 1; attackRow >= 1, attackCol <= 8; --attackRow, ++attackCol)
+        for (attackRow = row - 1, attackCol = col + 1; attackRow >= 1 && attackCol <= 8; --attackRow, ++attackCol)
             underAttacked[attackRow][attackCol]++;
 
         /// Diagonal down right
-        for (attackRow = row + 1, attackCol = col + 1; attackRow <= 8, attackCol <= 8; ++attackRow, ++attackCol)
+        for (attackRow = row + 1, attackCol = col + 1; attackRow <= 8 && attackCol <= 8; ++attackRow, ++attackCol)
             underAttacked[attackRow][attackCol]++;
 
         dfs(col + 1);
@@ -65,10 +65,10 @@ void dfs(int col) {
         for (attackRow = row, attackCol = col + 1; attackCol <= 8; ++attackCol)
             underAttacked[attackRow][attackCol]--;
 
-        for (attackRow = row - 1, attackCol = col + 1; attackRow >= 1, attackCol <= 8; --attackRow, ++attackCol)
+        for (attackRow = row - 1, attackCol = col + 1; attackRow >= 1 && attackCol <= 8; --attackRow, ++attackCol)
             underAttacked[attackRow][attackCol]--;
 
-        for (attackRow = row + 1, attackCol = col + 1; attackRow <= 8, attackCol <= 8; ++attackRow, ++attackCol)
+        for (attackRow = row + 1, attackCol = col + 1; attackRow <= 8 && attackCol <= 8; ++attackRow, ++attackCol)
             underAttacked[attackRow][attackCol]--;
     }
 }

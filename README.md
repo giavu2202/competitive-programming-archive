@@ -54,7 +54,7 @@ Solutions are written in C++ and can be compiled using GCC.
 
 For example, to run the CSES Increasing Array solution on Windows with MinGW g++:
 
-`g++ -std=c++23 -O2 -Wall -Wextra solutions/cses/introductory-problems/1094-increasing-array.cpp -o solution.exe`
+`g++ -std=gnu++23 -O2 -Wall -Wextra solutions/cses/introductory-problems/1094-increasing-array.cpp -o solution.exe`
 
 Then execute:
 
