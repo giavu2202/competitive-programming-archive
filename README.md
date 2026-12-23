@@ -2,12 +2,12 @@
 
 *Algorithms · Data Structures · Problem Solving · C++*
 
-A curated archive of competitive programming solutions and learning notes. I maintain this repository to document my problem-solving practice and support my work teaching competitive programming to Grade 9 students.
+A curated archive of competitive programming solutions and learning notes. I maintain this repository to document my problem-solving practice and support my work teaching competitive programming to mainly Grade 9 students.
 
 ## Browse the repository
 
 - **[Solutions](solutions/)** — C++ source files, organized by online judge and optionally by topic.
-- **[Algorithm Notes](notes/)** — explanations in separate Vietnamese and English Markdown files.
+- **[Notes](notes/)** — explanations in separate Vietnamese and English Markdown files.
 - **[Compile Checker](tools/README.en.md)** — compile a file, a folder, or the whole archive without opening every solution in an IDE. [Vietnamese instructions](tools/README.vi.md).
 
 These links point to directories or guides, so adding more problems and notes does not require maintaining a manual index.
@@ -27,5 +27,3 @@ These links point to directories or guides, so adding more problems and notes do
 I develop solutions locally, submit them to their online judges, and archive selected solutions here. The [Compile Checker](tools/README.en.md) is optional and checks only whether source files compile and link; **it does not verify algorithm correctness or Accepted verdicts**.
 
 ---
-
-*Consistent practice, clear code, and a growing reference for teaching algorithms.*
