@@ -7,8 +7,8 @@ A curated archive of competitive programming solutions and learning notes. I mai
 ## Browse the repository
 
 - **[Solutions](solutions/)** — C++ source files, organized by online judge and optionally by topic.
-- **[Algorithm Notes](notes/README.md)** — explanations in separate Vietnamese and English Markdown files.
-- **[Compile Checker](tools/README.md)** — compile a file, a folder, or the whole archive without opening every solution in an IDE. [Vietnamese instructions](tools/README.vi.md).
+- **[Algorithm Notes](notes/)** — explanations in separate Vietnamese and English Markdown files.
+- **[Compile Checker](tools/README.en.md)** — compile a file, a folder, or the whole archive without opening every solution in an IDE. [Vietnamese instructions](tools/README.vi.md).
 
 These links point to directories or guides, so adding more problems and notes does not require maintaining a manual index.
 
@@ -24,7 +24,7 @@ These links point to directories or guides, so adding more problems and notes do
 
 **Language:** GNU++23 (`-std=gnu++23`). **Compiler:** GNU G++ / MinGW, as used with Code::Blocks on Windows.
 
-I develop solutions locally, submit them to their online judges, and archive selected solutions here. The [Compile Checker](tools/README.md) is optional and checks only whether source files compile and link; **it does not verify algorithm correctness or Accepted verdicts**.
+I develop solutions locally, submit them to their online judges, and archive selected solutions here. The [Compile Checker](tools/README.en.md) is optional and checks only whether source files compile and link; **it does not verify algorithm correctness or Accepted verdicts**.
 
 ---
 
