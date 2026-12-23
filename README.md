@@ -1,72 +1,31 @@
 # Competitive Programming Archive
 
-*Algorithms · Data Structures · C++ · Problem Solving*
+*Algorithms · Data Structures · Problem Solving · C++*
 
-A personal collection of competitive programming solutions, organized for clarity, consistency, and long-term learning.
+A curated archive of competitive programming solutions and learning notes. I maintain this repository to document my problem-solving practice and support my work teaching competitive programming to Grade 9 students.
 
----
+## Browse the repository
 
-## About This Repository
+- **[Solutions](solutions/)** — C++ source files, organized by online judge and optionally by topic.
+- **[Algorithm Notes](notes/README.md)** — explanations in separate Vietnamese and English Markdown files.
+- **[Compile Checker](tools/README.md)** — compile a file, a folder, or the whole archive without opening every solution in an IDE. [Vietnamese instructions](tools/README.vi.md).
 
-This repository documents my journey in competitive programming and algorithmic problem solving.
+These links point to directories or guides, so adding more problems and notes does not require maintaining a manual index.
 
-As a competitive programming instructor for Grade 9 students, I believe that writing clean code and understanding the reasoning behind each solution are just as important as getting an Accepted verdict.
+## Conventions
 
-**What you'll find here:**
+- Keep each submitted solution in its own `.cpp` file under `solutions/`.
+- Prefer descriptive filenames with the judge's problem identifier, such as `1094-increasing-array.cpp`.
+- Cite the original problem URL and describe the approach or complexity when useful.
+- Write reusable explanations in `notes/`, with Vietnamese and English articles kept separate.
+- Keep generated binaries, private information, and personal editor settings out of Git.
 
-- C++ solutions to algorithmic problems from online judges.
-- Consistent naming conventions and organized source code.
-- Algorithm descriptions and complexity analysis.
-- A growing reference for problem-solving techniques.
+## Environment and workflow
 
-## Explore Solutions
+**Language:** GNU++23 (`-std=gnu++23`). **Compiler:** GNU G++ / MinGW, as used with Code::Blocks on Windows.
 
-Solutions are organized by **platform and problem category**, making them easy to browse without maintaining a manual problem index.
-
-**CSES Problem Set**
-
-[Browse introductory problems](solutions/cses/introductory-problems/)
-
-More platforms and categories will be added as the archive grows.
-
-## Repository Conventions
-
-**File naming**
-
-`<problem-id>-<problem-name>.cpp`
-
-**Example**
-
-`solutions/cses/introductory-problems/1094-increasing-array.cpp`
-
-Each solution aims to include:
-
-- Original problem name, ID, and URL.
-- Algorithm or technique used.
-- Time complexity — `O(...)`.
-- Auxiliary space complexity — `O(...)`.
-
-The focus is on correctness, readability, and maintainability rather than simply collecting large numbers of submissions.
-
-## Build & Run
-
-Solutions are written in C++ and can be compiled using GCC.
-
-For example, to run the CSES Increasing Array solution on Windows with MinGW g++:
-
-`g++ -std=gnu++23 -O2 -Wall -Wextra solutions/cses/introductory-problems/1094-increasing-array.cpp -o solution.exe`
-
-Then execute:
-
-`./solution.exe`
-
-## Development Principles
-
-- **Correctness first.** Verify solutions through testing and online judges.
-- **Clarity over cleverness.** Prefer understandable implementations.
-- **Consistency matters.** Follow predictable naming and documentation conventions.
-- **Continuous improvement.** Refactor and improve existing solutions when necessary.
+I develop solutions locally, submit them to their online judges, and archive selected solutions here. The [Compile Checker](tools/README.md) is optional and checks only whether source files compile and link; **it does not verify algorithm correctness or Accepted verdicts**.
 
 ---
 
-*Built through consistent practice, curiosity, and a passion for teaching algorithms.*
+*Consistent practice, clear code, and a growing reference for teaching algorithms.*
