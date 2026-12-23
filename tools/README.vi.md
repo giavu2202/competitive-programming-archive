@@ -2,7 +2,7 @@
 
 **[Hướng dẫn tiếng Anh](README.en.md)**
 
-Công cụ nhỏ giúp **kiểm tra khả năng biên dịch của nhiều lời giải C++ chỉ bằng một lệnh**. Mỗi file `.cpp` được biên dịch riêng vì các bài Competitive Programming thường đều có hàm `main()`.
+Tool giúp **kiểm tra khả năng biên dịch của nhiều lời giải C++ chỉ bằng một lệnh**. Mỗi file `.cpp` được biên dịch riêng vì các bài Competitive Programming thường đều có hàm `main()`.
 
 **Không cần mở từng file trong Code::Blocks hoặc cài GitHub Actions.**
 
@@ -14,7 +14,7 @@ Công cụ nhỏ giúp **kiểm tra khả năng biên dịch của nhiều lời
 - **GNU G++ (MinGW)**, ưu tiên compiler có sẵn trong **Code::Blocks**.
 - Repository đã được tải về máy bằng Git.
 
-Chuẩn mặc định là **GNU++23** (`-std=gnu++23`). Script đã thiết lập sẵn; **không cần gõ lại chuẩn C++ mỗi lần kiểm tra**.
+Mặc định là **GNU++23** (`-std=gnu++23`). Script đã thiết lập sẵn; **không cần gõ lại chuẩn C++ mỗi lần kiểm tra**.
 
 ### Thiết lập lần đầu
 
