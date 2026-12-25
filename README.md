@@ -2,8 +2,10 @@
 
 *Algorithms · Data Structures · Problem Solving · C++*
 
-A curated archive of competitive programming solutions and learning notes. I maintain this repository to document my problem-solving practice and support my work teaching competitive programming to mainly Grade 9 students up to now.
 **[README Vietnamese version](README.vi.md)**
+
+A curated archive of competitive programming solutions and learning notes. I maintain this repository to document my problem-solving practice and support my work teaching competitive programming to mainly Grade 9 students up to now.
+
 ## Browse the repository
 
 - **[Solutions](solutions/)** — C++ source files, organized by online judge and optionally by topic.
