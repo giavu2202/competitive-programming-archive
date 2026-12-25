@@ -1,6 +1,6 @@
 # Euclidean Algorithm and Its Applications
 
-> **Topics:** Number Theory · Greatest Common Divisor · Diophantine Equations · Modular Arithmetic
+> **Topics:** Number Theory · Greatest Common Divisor · Diophantine Equations · Modular Arithmetic                
 > **Vietnamese version:** [Thuật toán Euclid và các ứng dụng](../../vi/algorithms/euclidean-algorithm.md)
 
 **This note starts with the basic Euclidean algorithm and then covers three important applications:**
