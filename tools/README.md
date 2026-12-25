@@ -1,6 +1,6 @@
 # C++ Compile Checker
 
-**English** | [Vietnamese guide](README.vi.md)
+[Vietnamese guide](README.vi.md)
 
 Check whether **one file, a folder, or every C++ solution** can compile without opening them one by one in Code::Blocks.
 
