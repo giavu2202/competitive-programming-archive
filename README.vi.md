@@ -2,8 +2,9 @@
 
 *Thuật toán · Cấu trúc dữ liệu · Giải thuật · C++*
 
-Repository này lưu lại quá trình luyện tập giải bài cũng như hỗ trợ công việc giảng dạy lập trình thi đấu, hiện tại chủ yếu cho học sinh lớp 9.
+**[README bản tiếng Anh](README.md)**
 
+Repository này lưu lại quá trình luyện tập giải bài cũng như hỗ trợ công việc giảng dạy lập trình thi đấu, hiện tại chủ yếu cho học sinh lớp 9.
 ## Duyệt repository
 
 - **[Lời giải](solutions/)** — các tệp mã nguồn C++, được sắp xếp theo online judge và có thể kèm theo chủ đề.
