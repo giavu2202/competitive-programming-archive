@@ -36,14 +36,14 @@ Check whether **one file, a folder, or every C++ solution** can compile without 
 | Check all solutions | `bash tools/check-compile.sh all` |
 | Check one platform or topic | `bash tools/check-compile.sh dir solutions/cses` |
 | Check a smaller topic folder | `bash tools/check-compile.sh dir solutions/cses/dynamic-programming` |
-| Check one file | `bash tools/check-compile.sh files solutions/cses/introductory-problems/1094-increasing-array.cpp` |
+| Check one file | `bash tools/check-compile.sh files "solutions/cses/introductory-problems/1094 - Increasing Array.cpp"` |
 
 To check multiple selected files, put their paths after `files`:
 
 ```bash
 bash tools/check-compile.sh files \
-  solutions/cses/introductory-problems/1094-increasing-array.cpp \
-  solutions/cses/dynamic-programming/1633-dice-combinations.cpp
+  "solutions/cses/introductory-problems/1094 - Increasing Array.cpp" \
+  "solutions/cses/dynamic-programming/1633 - Dice Combinations.cpp"
 ```
 
 Replace the example paths with the files or folders you actually want to check. **You never need to edit this README when a new judge or category is added**: `all` and `dir` discover files automatically. Use quotes around paths containing spaces or special characters.

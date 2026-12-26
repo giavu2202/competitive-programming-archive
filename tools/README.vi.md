@@ -60,17 +60,17 @@ Mở Git Bash **tại thư mục gốc repository** (nơi có `solutions/` và `
 | **Toàn bộ** file `.cpp` | `bash tools/check-compile.sh all` |
 | Mọi bài **CSES** | `bash tools/check-compile.sh dir solutions/cses` |
 | Chỉ thư mục CSES **Dynamic Programming** | `bash tools/check-compile.sh dir solutions/cses/dynamic-programming` |
-| **Một** file | `bash tools/check-compile.sh files solutions/cses/introductory-problems/1094-increasing-array.cpp` |
+| **Một** file | `bash tools/check-compile.sh files "solutions/cses/introductory-problems/1094 - Increasing Array.cpp"` |
 
 Nếu muốn kiểm tra **nhiều file được chọn**:
 
 ```bash
 bash tools/check-compile.sh files \
-  solutions/cses/introductory-problems/1094-increasing-array.cpp \
-  solutions/cses/dynamic-programming/1633-dice-combinations.cpp
+  "solutions/cses/introductory-problems/1094 - Increasing Array.cpp" \
+  "solutions/cses/dynamic-programming/1633 - Dice Combinations.cpp"
 ```
 
-Nếu tên file có khoảng trắng, hãy đặt đường dẫn trong dấu nháy. Với file mới, nên ưu tiên chữ, số và dấu gạch nối; các ký tự như `!` hoặc dấu nháy đơn dễ gây vướng khi nhập lệnh trong Git Bash.
+Với tên file có khoảng trắng, hãy đặt toàn bộ đường dẫn trong dấu nháy khi dùng chế độ `files`. Đối với tên có dấu `!`, nên dùng dấu nháy đơn trong Git Bash.
 
 Không cần cập nhật README khi bổ sung bài hoặc nền tảng Online Judge mới; script tự tìm file trong thư mục bạn chọn.
 
@@ -79,8 +79,8 @@ Không cần cập nhật README khi bổ sung bài hoặc nền tảng Online J
 Ví dụ kết quả thành công:
 
 ```text
-[CHECK] solutions/cses/introductory-problems/1094-increasing-array.cpp
-[OK] solutions/cses/introductory-problems/1094-increasing-array.cpp
+[CHECK] solutions/cses/introductory-problems/1094 - Increasing Array.cpp
+[OK] solutions/cses/introductory-problems/1094 - Increasing Array.cpp
 
 Summary: 1 passed, 0 failed, 1 total
 ```

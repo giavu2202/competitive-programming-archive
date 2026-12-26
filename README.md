@@ -15,7 +15,7 @@ A curated archive of competitive programming solutions and learning notes. I mai
 ## Conventions
 
 - Keep each submitted solution in its own `.cpp` file under `solutions/`.
-- Prefer descriptive filenames with the judge's problem identifier, such as `1094-increasing-array.cpp`.
+- Name files as `<Problem ID> - <Problem Name>.cpp`, for example `1094 - Increasing Array.cpp`.
 - Cite the original problem URL and describe the approach or complexity when useful.
 - Explanations in `notes/`, with Vietnamese and English articles kept separate.
 - Keep generated binaries, private information, and personal editor settings out of Git.

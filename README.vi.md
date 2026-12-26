@@ -14,7 +14,7 @@ Repository này lưu lại quá trình luyện tập giải bài cũng như hỗ
 ## Quy ước
 
 - Lưu mỗi lời giải đã nộp vào một tệp `.cpp` riêng trong thư mục `solutions/`.
-- Ưu tiên đặt tên tệp rõ nghĩa kèm theo mã bài của hệ thống chấm, ví dụ `1094-increasing-array.cpp`.
+- Đặt tên tệp theo mẫu `<Mã bài> - <Tên bài>.cpp`, ví dụ `1094 - Increasing Array.cpp`.
 - Trích dẫn đường dẫn gốc của bài toán và mô tả hướng tiếp cận hoặc độ phức tạp khi cần thiết.
 - Các phần ghi chú trong thư mục `notes/`, tách riêng bài viết tiếng Việt và tiếng Anh.
 - Không đưa các tệp thực thi đã biên dịch, thông tin cá nhân và thiết lập trình soạn thảo cá nhân lên Git.
