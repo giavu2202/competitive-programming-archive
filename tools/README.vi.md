@@ -1,6 +1,6 @@
 # Hướng dẫn C++ Compile Checker
 
-**[Hướng dẫn tiếng Anh](README.en.md)**
+**[Hướng dẫn tiếng Anh](README.md)**
 
 Tool giúp **kiểm tra khả năng biên dịch của nhiều lời giải C++ chỉ bằng một lệnh**. Mỗi file `.cpp` được biên dịch riêng vì các bài Competitive Programming thường đều có hàm `main()`.
 
