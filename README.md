@@ -10,7 +10,7 @@ A curated archive of competitive programming solutions and learning notes. I mai
 
 - **[Solutions](solutions/)** — C++ source files, organized by online judge and optionally by topic.
 - **[Notes](notes/)** — explanations in separate Vietnamese and English Markdown files.
-- **[Compile Checker](tools/README.en.md)** — compile a file, a folder, or the whole archive without opening every solution in an IDE.
+- **[Compile Checker](tools/README.md)** — compile a file, a folder, or the whole archive without opening every solution in an IDE.
 
 ## Conventions
 
