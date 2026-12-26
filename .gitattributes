@@ -1,0 +1,2 @@
+# Prevent CRLF line endings from breaking Bash scripts in Git Bash on Windows.
+*.sh text eol=lf
