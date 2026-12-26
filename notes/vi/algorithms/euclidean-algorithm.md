@@ -1,7 +1,7 @@
 # Thuật toán Euclid và các ứng dụng
 
 > **Chủ đề:** Số học · Ước chung lớn nhất · Diophantine · Modulo      
-> **Phiên bản tiếng Anh:** [Euclidean Algorithm and Its Applications](../../en/algorithms/Euclidean Algorithm.md)
+> **Phiên bản tiếng Anh:** [Euclidean Algorithm and Its Applications](../../en/algorithms/euclidean-algorithm.md)
 
 **Tài liệu này đi từ thuật toán Euclid cơ bản đến ba ứng dụng quan trọng:**
 * Thuật toán Euclid mở rộng
