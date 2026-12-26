@@ -1,7 +1,7 @@
 # Thuật toán Euclid và các ứng dụng
 
-> **Chủ đề:** Số học · Ước chung lớn nhất · Diophantine · Modulo  
-> **Phiên bản tiếng Anh:** [Euclidean Algorithm and Its Applications](../../en/algorithms/euclidean-algorithm.md)
+> **Chủ đề:** Số học · Ước chung lớn nhất · Diophantine · Modulo      
+> **Phiên bản tiếng Anh:** [Euclidean Algorithm and Its Applications](../../en/algorithms/Euclidean Algorithm.md)
 
 **Tài liệu này đi từ thuật toán Euclid cơ bản đến ba ứng dụng quan trọng:**
 * Thuật toán Euclid mở rộng
@@ -608,17 +608,10 @@ Khi đó $x\bmod m$ là nghịch đảo modulo của $a$, nếu GCD bằng 1.
 
 ## 5. Bài tập áp dụng
 
-https://codeforces.com/problemset/problem/300/C
-
-https://dmoj.ca/problem/modinv
-
-https://open.kattis.com/problems/modulararithmetic
-
-https://codeforces.com/problemset/problem/1999/F
-
-https://codeforces.com/problemset/problem/633/A
-
-https://oj.vnoi.info/problem/integer7
-
-https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4628
-
+1. [Beautiful Numbers](https://codeforces.com/problemset/problem/300/C)
+2. [Modular Multiplicative Inverse](https://dmoj.ca/problem/modinv)
+3. [Modular Arithmetic](https://open.kattis.com/problems/modulararithmetic)
+4. [Expected Median](https://codeforces.com/problemset/problem/1999/F)
+5. [Ebony and Ivory](https://codeforces.com/problemset/problem/633/A)
+6. [VM 08 Bài 05 - Số nguyên](https://oj.vnoi.info/problem/integer7)
+7. [12775 - Gift Dilemma](https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4628)
