@@ -24,6 +24,6 @@ A curated archive of competitive programming solutions and learning notes. I mai
 
 **Language:** GNU++23 (`-std=gnu++23`). **Compiler:** GNU G++ / MinGW, as used with Code::Blocks on Windows.
 
-I develop solutions locally, submit them to their online judges, and archive selected solutions here. The [Compile Checker](tools/README.en.md) is optional and checks only whether source files compile and link; **it does not verify algorithm correctness or Accepted verdicts**.
+I develop solutions locally, submit them to their online judges, and archive selected solutions here. The [Compile Checker](tools/README.md) is optional and checks only whether source files compile and link; **it does not verify algorithm correctness or Accepted verdicts**.
 
 ---
