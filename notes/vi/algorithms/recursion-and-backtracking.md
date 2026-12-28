@@ -369,7 +369,7 @@ void genPermutation(int pos) {
 
         permutation[pos] = i;      // Chọn số i
 		used[i] = true;            // Đánh dấu đã chọn
-		
+
         genPermutation(pos + 1);   // Đi tiếp
 
         permutation[pos] = -1;     // Bỏ số vừa chọn

@@ -367,9 +367,9 @@ void genPermutation(int pos) {
     for (int i = 1; i <= n; ++i) {
         if (used[i]) continue;
 
-        permutation[pos] = i;      // Choose number i
-		used[i] = true;            // Mark chosen number 
-		
+	    permutation[pos] = i;      // Choose number i
+		used[i] = true;            // Mark chosen number
+
         genPermutation(pos + 1);   // Explore down
 
         permutation[pos] = -1;     // Undo
