@@ -358,22 +358,21 @@ bool used[N];
 
 void genPermutation(int pos) {
     if (pos > n) {
-        for (int i = 1; i <= n; ++i) 
-            cout << permutation[i] << " ";
+        for (int i = 1; i <= n; i++) cout << permutation[i] << " ";
         cout << '\n';
         return;
     }
 
-    for (int i = 1; i <= n; ++i) {
+    for (int i = 1; i <= n; i++) {
         if (used[i]) continue;
-		
-		permutation[pos] = i;    // Chọn số i
-		used[i] = true;          // Đánh dấu đã chọn
+
+        permutation[pos] = i;    // Chọn số i
+        used[i] = true;          // Đánh dấu đã dùng i
 
         genPermutation(pos + 1); // Đi tiếp
 
-        permutation[pos] = -1;   // Bỏ số vừa chọn
-        used[i] = false;         // Hoàn tác đánh dấu
+        permutation[pos] = 0;    // Bỏ chọn số i
+        used[i] = false;         // Đánh dấu không dùng i
     }
 }
 
