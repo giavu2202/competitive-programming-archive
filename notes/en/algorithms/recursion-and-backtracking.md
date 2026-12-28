@@ -357,23 +357,23 @@ int permutation[N];
 bool used[N];
 
 void genPermutation(int pos) { 
-	if (pos > n) {
-		for (int i = 1; i <= n; ++i) cout << permutation[i] << " "; 
-		cout << '\n'; 
-		return; 
-	} 
+    if (pos > n) {
+        for (int i = 1; i <= n; ++i) cout << permutation[i] << " "; 
+        cout << '\n'; 
+        return; 
+    } 
 	
-	for (int i = 1; i <= n; ++i) {
-		if (used[i]) continue; 
+    for (int i = 1; i <= n; ++i) {
+        if (used[i]) continue; 
 		
-		permutation[pos] = i;		// Choose number i
-		used[i] = true;			// Mark chosen number
+        permutation[pos] = i;    // Choose number i
+        used[i] = true;	         // Mark chosen number
 		
-		genPermutation(pos + 1);	// Explore down
+        genPermutation(pos + 1); // Explore down
 		
-		permutation[pos] = -1;		// Undo
-		used[i] = false;		// Unmark chosen number
-	} 
+        permutation[pos] = -1;   // Undo
+        used[i] = false;         // Unmark chosen number
+    } 
 }
 
 int main() {
