@@ -1,6 +1,6 @@
 # Cấu trúc dữ liệu Ngăn xếp (Stack)
 
-> **Chủ đề:** Stack · LIFO · STL 
+> **Chủ đề:** Stack · LIFO · STL                                 
 > **Phiên bản tiếng Anh:** [Stack Data Structure](../../en/data-structures/stack.md)
 
 **Nội dung chính:**
