@@ -3,7 +3,8 @@
 > **Topics:** Number Theory · Greatest Common Divisor · Diophantine Equations · Modular Arithmetic                
 > **Vietnamese version:** [Thuật toán Euclid và các ứng dụng](../../vi/algorithms/euclidean-algorithm.md)
 
-**This note starts with the basic Euclidean algorithm and then covers three important applications:**
+**Main contents:**
+* Euclidean Algorithm
 - The Extended Euclidean Algorithm
 - Linear Diophantine Equations in Two Variables
 - Modular Inverses
@@ -604,10 +605,16 @@ Most combination problems use a prime modulus $m$ together with the condition $n
 
 ## 5. Practice Problems
 
-1. [Beautiful Numbers](https://codeforces.com/problemset/problem/300/C)
-2. [Modular Multiplicative Inverse](https://dmoj.ca/problem/modinv)
-3. [Modular Arithmetic](https://open.kattis.com/problems/modulararithmetic)
-4. [Expected Median](https://codeforces.com/problemset/problem/1999/F)
-5. [Ebony and Ivory](https://codeforces.com/problemset/problem/633/A)
-6. [VM 08 Bài 05 - Số nguyên](https://oj.vnoi.info/problem/integer7)
-7. [12775 - Gift Dilemma](https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4628)
+1. [Beautiful Numbers - Codeforces 300C](https://codeforces.com/problemset/problem/300/C)
+
+2. [Modular Multiplicative Inverse - DMOJ modinv](https://dmoj.ca/problem/modinv)
+
+3. [Modular Arithmetic - Kattis modulararithmetic](https://open.kattis.com/problems/modulararithmetic)
+
+4. [Expected Median - Codeforces 1999F](https://codeforces.com/problemset/problem/1999/F)
+
+5. [Ebony and Ivory - Codeforces 633A](https://codeforces.com/problemset/problem/633/A)
+
+6. [Số nguyên - VNOJ integer7](https://oj.vnoi.info/problem/integer7)
+
+7. [Gift Dilemma - UVa 12775](https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4628)

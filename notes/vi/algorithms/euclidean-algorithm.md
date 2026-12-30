@@ -3,10 +3,11 @@
 > **Chủ đề:** Số học · Ước chung lớn nhất · Diophantine · Modulo      
 > **Phiên bản tiếng Anh:** [Euclidean Algorithm and Its Applications](../../en/algorithms/euclidean-algorithm.md)
 
-**Tài liệu này đi từ thuật toán Euclid cơ bản đến ba ứng dụng quan trọng:**
+**Nội dung chính:**
+* Thuật toán Euclid
 * Thuật toán Euclid mở rộng
 * Phương trình Diophantine tuyến tính hai ẩn
-* Nghịch đảo
+* Nghịch đảo modulo
 
 **Quy ước:** 
 * Trong phần trình bày và code dưới, coi $a,b$ là các số nguyên không âm và không cùng bằng 0
@@ -608,10 +609,16 @@ Khi đó $x\bmod m$ là nghịch đảo modulo của $a$, nếu GCD bằng 1.
 
 ## 5. Bài tập áp dụng
 
-1. [Beautiful Numbers](https://codeforces.com/problemset/problem/300/C)
-2. [Modular Multiplicative Inverse](https://dmoj.ca/problem/modinv)
-3. [Modular Arithmetic](https://open.kattis.com/problems/modulararithmetic)
-4. [Expected Median](https://codeforces.com/problemset/problem/1999/F)
-5. [Ebony and Ivory](https://codeforces.com/problemset/problem/633/A)
-6. [VM 08 Bài 05 - Số nguyên](https://oj.vnoi.info/problem/integer7)
-7. [12775 - Gift Dilemma](https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4628)
+1. [Beautiful Numbers - Codeforces 300C](https://codeforces.com/problemset/problem/300/C)
+
+2. [Modular Multiplicative Inverse - DMOJ modinv](https://dmoj.ca/problem/modinv)
+
+3. [Modular Arithmetic - Kattis modulararithmetic](https://open.kattis.com/problems/modulararithmetic)
+
+4. [Expected Median - Codeforces 1999F](https://codeforces.com/problemset/problem/1999/F)
+
+5. [Ebony and Ivory - Codeforces 633A](https://codeforces.com/problemset/problem/633/A)
+
+6. [Số nguyên - VNOJ integer7](https://oj.vnoi.info/problem/integer7)
+
+7. [Gift Dilemma - UVa 12775](https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4628)

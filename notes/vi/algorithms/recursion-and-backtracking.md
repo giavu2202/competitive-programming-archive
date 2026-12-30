@@ -3,7 +3,7 @@
 > **Chủ đề:** Đệ quy · Quay lui · Vét cạn · Sinh cấu hình  
 > **Phiên bản tiếng Anh:** [Recursion and Backtracking](../../en/algorithms/recursion-and-backtracking.md)
 
-**Tài liệu này gồm hai nội dung chính:**
+**Nội dung chính:**
 * Đệ quy: giải một bài toán bằng cách gọi lại chính bài toán đó ở dạng nhỏ hơn.
 * Quay lui: thử từng lựa chọn, đi tiếp và quay lại để thử những lựa chọn khác.
 
@@ -436,13 +436,23 @@ Quay lui thường được cài đặt bằng đệ quy, nhưng không phải m
 
 ## 4. Bài tập áp dụng
 
-1. [Preparing Olympiad](https://codeforces.com/problemset/problem/550/B)
-2. [Apple Division](https://cses.fi/problemset/task/1623)
-3. [Creating Strings](https://cses.fi/problemset/task/1622)
-4. [ORXOR](https://atcoder.jp/contests/abc197/tasks/abc197_c)
-5. [Shower Line](https://codeforces.com/problemset/problem/431/B)
-6. [Count Order](https://atcoder.jp/contests/abc150/tasks/abc150_c)
-7. [Average Length](https://atcoder.jp/contests/abc145/tasks/abc145_c)
-8. [Petr and a Combination Lock](https://codeforces.com/problemset/problem/1097/B)
-9. [Chessboard and Queens](https://cses.fi/problemset/task/1624)
-10. [Tower of Hanoi](https://cses.fi/problemset/task/2165)
+1. [Preparing Olympiad - Codeforces 550B](https://codeforces.com/problemset/problem/550/B)
+
+2. [Apple Division - CSES 1623](https://cses.fi/problemset/task/1623)
+
+3. [Creating Strings - CSES 1622](https://cses.fi/problemset/task/1622)
+
+4. [ORXOR - AtCoder abc197_c](https://atcoder.jp/contests/abc197/tasks/abc197_c)
+
+5. [Shower Line - Codeforces 431B](https://codeforces.com/problemset/problem/431/B)
+
+6. [Count Order - AtCoder abc150_c](https://atcoder.jp/contests/abc150/tasks/abc150_c)
+
+7. [Average Length - AtCoder abc145_c](https://atcoder.jp/contests/abc145/tasks/abc145_c)
+
+8. [Petr and a Combination Lock - Codeforces 1097B](https://codeforces.com/problemset/problem/1097/B)
+
+9. [Chessboard and Queens - CSES 1624](https://cses.fi/problemset/task/1624)
+
+10. [Tower of Hanoi - CSES 2165](https://cses.fi/problemset/task/2165)
+
