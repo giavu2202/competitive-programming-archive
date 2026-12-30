@@ -1,6 +1,6 @@
 # Cấu trúc dữ liệu Hàng đợi hai đầu (Deque)
 
-> **Chủ đề:** Deque · Monotonic Deque · STL
+> **Chủ đề:** Deque · Monotonic Deque · STL            
 > **Phiên bản tiếng Anh:** [Deque Data Structure](../../en/data-structures/deque.md)
 
 **Nội dung chính:**
