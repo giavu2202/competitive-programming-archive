@@ -1,7 +1,7 @@
 # Deque Data Structure (Double-Ended Queue)
 
 > **Topics:** Deque · Monotonic Deque · STL  
-> **Vietnamese version:** [Cấu trúc dữ liệu Deque (Hàng đợi hai đầu)](../../vi/data-structures/deque.md)
+> **Vietnamese version:** [Cấu trúc dữ liệu Hàng đợi hai đầu (Deque)](../../vi/data-structures/deque.md)
 
 **Main contents:**
 * What a Deque is and how it differs from a regular Queue.
