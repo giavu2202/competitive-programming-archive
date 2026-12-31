@@ -1,4 +1,4 @@
-# Quy hoạch động cơ bản (Dynamic Programming)
+# Quy hoạch động cơ bản (Basic Dynamic Programming)
 
 > **Chủ đề:** Quy hoạch động · Trạng thái · Công thức chuyển · Ghi nhớ kết quả · DP một chiều và hai chiều  
 > **Phiên bản tiếng Anh:** [Basic Dynamic Programming](../../en/algorithms/dynamic-programming-basic.md)
