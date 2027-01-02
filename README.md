@@ -10,7 +10,7 @@ My archive of competitive programming solutions and learning notes.
 
 - **[Solutions](solutions/)** — C++ source files, organized by online judge and optionally by topic.
 - **[Notes](notes/README.md)** — explanations in separate Vietnamese and English Markdown files.
-- **[Compile Checker](tools/README.md)** — compile a file, a folder, or the whole archive without opening every solution in an IDE.
+- **[Compile Checker](tools/compile-checker/README.md)** — compile a file, a folder, or the whole archive without opening every solution in an IDE.
 
 ## Conventions
 
@@ -24,6 +24,6 @@ My archive of competitive programming solutions and learning notes.
 
 **Language:** GNU++23 (`-std=gnu++23`). **Compiler:** GNU G++ / MinGW, as used with Code::Blocks on Windows.
 
-The [Compile Checker](tools/README.md) is optional and checks only whether source files compile and link; **it does not verify algorithm correctness or Accepted verdicts**.
+The [Compile Checker](tools/compile-checker/README.md) is optional and checks only whether source files compile and link; **it does not verify algorithm correctness or Accepted verdicts**.
 
 ---
