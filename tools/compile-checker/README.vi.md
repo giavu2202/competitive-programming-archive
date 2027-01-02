@@ -55,17 +55,17 @@ Lệnh `export` chỉ có hiệu lực với cửa sổ Git Bash hiện tại. N
 
 Mở Git Bash **tại thư mục gốc repository** (nơi có `solutions/` và `tools/`).
 
-| Muốn kiểm tra | Lệnh cần chạy |
-| --- | --- |
-| **Toàn bộ** file `.cpp` | `bash tools/check-compile.sh all` |
-| Mọi bài **CSES** | `bash tools/check-compile.sh dir solutions/cses` |
-| Chỉ thư mục CSES **Dynamic Programming** | `bash tools/check-compile.sh dir solutions/cses/dynamic-programming` |
-| **Một** file | `bash tools/check-compile.sh files "solutions/cses/introductory-problems/1094 - Increasing Array.cpp"` |
+| Muốn kiểm tra                            | Lệnh cần chạy                                                                                                          |
+| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| **Toàn bộ** file `.cpp`                  | `bash tools/compile-checker/check-compile.sh all`                                                                      |
+| Mọi bài **CSES**                         | `bash tools/compile-checker/check-compile.sh dir solutions/cses`                                                       |
+| Chỉ thư mục CSES **Dynamic Programming** | `bash tools/compile-checker/check-compile.sh dir solutions/cses/dynamic-programming`                                   |
+| **Một** file                             | `bash tools/compile-checker/check-compile.sh files "solutions/cses/introductory-problems/1094 - Increasing Array.cpp"` |
 
 Nếu muốn kiểm tra **nhiều file được chọn**:
 
 ```bash
-bash tools/check-compile.sh files \
+bash tools/compile-checker/check-compile.sh files \
   "solutions/cses/introductory-problems/1094 - Increasing Array.cpp" \
   "solutions/cses/dynamic-programming/1633 - Dice Combinations.cpp"
 ```
@@ -94,13 +94,13 @@ Script **biên dịch từng file độc lập**, tự xóa file thực thi tạ
 
 ## 4. Lỗi thường gặp
 
-| Lỗi | Cách xử lý |
-| --- | --- |
-| `g++: command not found` hoặc `Compiler not found: g++` | Thiết lập đường dẫn MinGW của Code::Blocks như phần 1. |
-| `tools/check-compile.sh: No such file or directory` | Chuyển vào **thư mục gốc repository**, rồi chạy lại. |
-| `unrecognized command-line option '-std=gnu++23'` | Kiểm tra `g++ --version` và `command -v g++`; có thể Git Bash đang dùng compiler khác hoặc quá cũ. |
-| Có dòng `[FAIL]` | Đọc lỗi biên dịch phía trên, sửa file đó rồi kiểm tra lại. |
-| `No .cpp files to check` | Kiểm tra lại đường dẫn thư mục hoặc tên file. |
+| Lỗi                                                                 | Cách xử lý                                                                                         |
+| ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `g++: command not found` hoặc `Compiler not found: g++`             | Thiết lập đường dẫn MinGW của Code::Blocks như phần 1.                                             |
+| `tools/compile-checker/check-compile.sh: No such file or directory` | Chuyển vào **thư mục gốc repository**, rồi chạy lại.                                               |
+| `unrecognized command-line option '-std=gnu++23'`                   | Kiểm tra `g++ --version` và `command -v g++`; có thể Git Bash đang dùng compiler khác hoặc quá cũ. |
+| Có dòng `[FAIL]`                                                    | Đọc lỗi biên dịch phía trên, sửa file đó rồi kiểm tra lại.                                         |
+| `No .cpp files to check`                                            | Kiểm tra lại đường dẫn thư mục hoặc tên file.                                                      |
 
 ## 5. Khi nào nên kiểm tra?
 
